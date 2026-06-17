@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Léo Plassin</title>
+    <meta name="description" content="Contactez Léo Plassin pour des opportunités de stages, alternances ou échanges professionnels en Génie Électrique et Informatique Industrielle (GEII).">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Léo <span>Plassin</span></a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="projets.html" class="nav-link">Projets</a>
+                <a href="interets.html" class="nav-link">Centres d'intérêt</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="https://www.linkedin.com/in/léo-plassin" target="_blank" rel="noopener" class="linkedin-btn">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <div class="container">
+            
+            <h1 class="section-title">Me Contacter</h1>
+            <p class="section-subtitle">Vous souhaitez échanger sur mon parcours, me proposer une opportunité de stage ou d'alternance, ou partager une expertise technique ? N'hésitez pas à m'envoyer un message.</p>
+
+            <div class="contact-container">
+                
+                <!-- Left: Information and Channels -->
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        Actuellement étudiant en 1ère année de BUT GEII, je suis particulièrement intéressé par les secteurs de l'automatisme, de l'informatique industrielle et de l'électronique de puissance. Je suis à l'écoute d'échanges constructifs et de opportunités professionnelles.
+                    </p>
+                    
+                    <div class="contact-channels">
+                        <!-- LinkedIn card -->
+                        <a href="https://www.linkedin.com/in/léo-plassin" target="_blank" rel="noopener" class="contact-channel-card">
+                            <div class="contact-channel-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-channel-details">
+                                <strong>Réseau Professionnel</strong>
+                                <span>linkedin.com/in/léo-plassin</span>
+                            </div>
+                        </a>
+
+                        <!-- Email card -->
+                        <a href="mailto:leo.plassin@free.fr" class="contact-channel-card">
+                            <div class="contact-channel-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-channel-details">
+                                <strong>Adresse Email</strong>
+                                <span>leo.plassin@free.fr</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="card contact-form-card">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nom complet *</label>
+                            <input type="text" id="name" class="form-control" placeholder="Votre nom et prénom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Adresse email *</label>
+                            <input type="email" id="email" class="form-control" placeholder="Votre adresse mail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Sujet *</label>
+                            <input type="text" id="subject" class="form-control" placeholder="ex: Proposition d'entretien / Stage" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" class="form-control" placeholder="Votre message..." required></textarea>
+                        </div>
+                        
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn">Envoyer le message</button>
+                        </div>
+
+                        <!-- Success status message container -->
+                        <div id="statusMsg" class="contact-status-msg"></div>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                &copy; 2026 <span>Léo Plassin</span>. Tous droits réservés.
+            </div>
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Accueil</a>
+                <a href="competences.html" class="footer-link">Compétences</a>
+                <a href="projets.html" class="footer-link">Projets</a>
+                <a href="interets.html" class="footer-link">Centres d'intérêt</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+                <a href="https://www.linkedin.com/in/léo-plassin" target="_blank" rel="noopener" class="footer-link" style="display: flex; align-items: center; gap: 4px;">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

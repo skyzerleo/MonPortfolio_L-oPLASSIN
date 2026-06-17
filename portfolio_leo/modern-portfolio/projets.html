@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Léo Plassin</title>
+    <meta name="description" content="Découvrez les projets académiques (SAE) et personnelsréalisés par Léo Plassin : Thermomètre de bain pour bébé, Kart à hélice.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Léo <span>Plassin</span></a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="projets.html" class="nav-link active">Projets</a>
+                <a href="interets.html" class="nav-link">Centres d'intérêt</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="https://www.linkedin.com/in/léo-plassin" target="_blank" rel="noopener" class="linkedin-btn">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <div class="container">
+            
+            <h1 class="section-title">Mes Projets de SAE</h1>
+            <p class="section-subtitle">Découvrez les projets académiques réalisés au cours de ma première année de formation en BUT GEII.</p>
+
+            <!-- ANCHOR NAVIGATION -->
+            <nav class="anchor-nav" aria-label="Navigation interne des projets">
+                <a href="#thermometre" class="anchor-btn">Thermomètre Bébé</a>
+                <a href="#kart" class="anchor-btn">Kart à Hélice</a>
+            </nav>
+
+            <!-- SECTION 1: PROJETS IUT (SAE) -->
+            <section id="projets-sae" class="projects-category">
+                
+                <div class="projects-grid full-width">
+                    
+                    <!-- Fiche 1: Thermomètre de bain -->
+                    <div class="card project-card" id="thermometre">
+                        <div class="project-header-row">
+                            <div>
+                                <span class="project-badge">SAE - Université</span>
+                                <h3 class="project-title">Thermomètre de bain bébé</h3>
+                                <p class="project-meta">Réalisé en BUT GEII</p>
+                            </div>
+                        </div>
+
+                        <!-- Galerie d'images du projet -->
+                        <div class="project-gallery">
+                            <div class="gallery-item" title="Carte dans son boîtier de test">
+                                <img src="thermometre_boitier.png" alt="Thermomètre de bain - Carte dans son boîtier">
+                                <span class="gallery-caption">Carte et boîtier de test (36.0°C)</span>
+                            </div>
+                            <div class="gallery-item" title="Routage du circuit imprimé (PCB)">
+                                <img src="thermometre_pcb.png" alt="Routage de la carte TDB - EQ45">
+                                <span class="gallery-caption">Routage du circuit imprimé TDB - EQ45 (100x60mm)</span>
+                            </div>
+                            <div class="gallery-item" title="Test de consommation sur table">
+                                <img src="thermometre_test.png" alt="Test de consommation (7.49 mA)">
+                                <span class="gallery-caption">Mesure de courant en test (7.49 mA)</span>
+                            </div>
+                        </div>
+
+                        <div class="project-details">
+                            <div class="project-section-detail">
+                                <strong>Objectif du projet</strong>
+                                <p>Concevoir et fabriquer un thermomètre de bain à bas coût de type "discount" (moins de 20 €) pour surveiller la température de l'eau d'un bain pour bébé. L'appareil doit avoir une autonomie supérieure à 24 heures de fonctionnement continu et alerter l'utilisateur si l'eau est trop froide (&lt; 36,0°C) ou trop chaude (&gt; 39,0°C).</p>
+                            </div>
+
+                            <div class="project-section-detail">
+                                <strong>Défi technique majeur</strong>
+                                <p>Traiter un signal analogique de température de manière entièrement matérielle, sans utiliser de microcontrôleur, pour limiter le coût. Le signal issu d'un capteur de température passe par un bloc de traitement analogique composé d'amplificateurs opérationnels (AOP) montés en comparateurs de seuils. Ces seuils fixes sont générés par un pont diviseur de tension résistif précis. Des portes logiques effectuent le décodage final pour piloter directement des LEDs de statut. L'alimentation globale est stabilisée à 5V via un régulateur linéaire connecté à une batterie LiPo 2s.</p>
+                            </div>
+
+                            <div class="project-section-detail">
+                                <strong>Apprentissage clé</strong>
+                                <p>Maîtrise de l'électronique analogique fondamentale (comparateurs de tension, calculs de dérive, ponts diviseurs) et gestion rigoureuse des contraintes d'autonomie et de budget imposées par un cahier des charges de produit grand public.</p>
+                            </div>
+
+                            <div class="project-specs">
+                                <strong>Caractéristiques techniques</strong>
+                                <ul>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Alerte Eau Froide : &lt; 36,0°C | Alerte Eau Chaude : &gt; 39,0°C
+                                    </li>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Traitement : Amplificateurs Opérationnels (AOP) & Portes Logiques
+                                    </li>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Alimentation : Batterie LiPo 2s avec Régulateur Linéaire 5V
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fiche 2: Kart à Hélice -->
+                    <div class="card project-card" id="kart">
+                        <div class="project-header-row">
+                            <div>
+                                <span class="project-badge">SAE - Université</span>
+                                <h3 class="project-title">Kart à Hélice Télécommandé</h3>
+                                <p class="project-meta">Réalisé en BUT GEII</p>
+                            </div>
+                        </div>
+
+                        <!-- Galerie d'images du projet -->
+                        <div class="project-gallery">
+                            <div class="gallery-item" title="Châssis du Kart à hélice et émetteur">
+                                <img src="kart_chassis.png" alt="Châssis du Kart à Hélice et émetteur">
+                                <span class="gallery-caption">Vue d'ensemble du Kart et de la télécommande avec vérification de l'angle des roues</span>
+                            </div>
+                            <div class="gallery-item" title="Boîtier de commande Kartoffel EQ43">
+                                <img src="kart_boitier.jpg" alt="Boîtier de commande Kartoffel EQ43">
+                                <span class="gallery-caption">Gravure du boîtier de la télécommande avec le logo de notre équipe "Kartoffel"</span>
+                            </div>
+                            <div class="gallery-item" title="Circuit imprimé (PCB) de l'émetteur/télécommande">
+                                <img src="kart_pcb_telecommande.png" alt="Routage PCB de l'émetteur">
+                                <span class="gallery-caption">Routage PCB émetteur (120x80mm)</span>
+                            </div>
+                            <div class="gallery-item" title="Circuit imprimé (PCB) du récepteur/moteur">
+                                <img src="kart_pcb_moteur.png" alt="Routage PCB du récepteur">
+                                <span class="gallery-caption">Routage PCB récepteur (100x75mm)</span>
+                            </div>
+                        </div>
+
+                        <div class="project-details">
+                            <div class="project-section-detail">
+                                <strong>Objectif du projet</strong>
+                                <p>Concevoir et fabriquer les cartes électroniques d'un émetteur et d'un récepteur pour un kart de modélisme propulsé par une hélice. Le récepteur doit permettre de contrôler la puissance du moteur, l'angle des roues directionnelles, l'activation d'un klaxon, et d'assurer des retours visuels (LED verte de tension, LED bleue de trame valide).</p>
+                            </div>
+
+                            <div class="project-section-detail">
+                                <strong>Défi technique majeur</strong>
+                                <p>Mettre en place une communication sans fil infrarouge fiable basée sur le protocole NEC en utilisant des microcontrôleurs ATMEGA328P. Les signaux IR sont émis à l'aide de LEDs infrarouges commutées via des transistors bipolaires. Côté utilisateur, la commande de vitesse s'effectue par un potentiomètre à glissière et celle de la direction par un potentiomètre rotatif. Le circuit d'alimentation abaisse la tension de la batterie Lipo 2s à 5V stables.</p>
+                            </div>
+
+                            <div class="project-section-detail">
+                                <strong>Apprentissage clé</strong>
+                                <p>Programmation de microcontrôleurs en langage C/C++, configuration d'interfaces de communication, gestion des timers et des interruptions logicielles, et réalisation complète du routage (PCB) de l'émetteur et du récepteur.</p>
+                            </div>
+
+                            <div class="project-specs">
+                                <strong>Caractéristiques techniques</strong>
+                                <ul>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Microcontrôleur : ATMEGA328P (Cœur de traitement Tx/Rx)
+                                    </li>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Protocole de Communication : Infrarouge NEC (LED & Transistor)
+                                    </li>
+                                    <li>
+                                        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                                        Interface : Potentiomètres (Glissière pour vitesse, rotatif pour direction)
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                &copy; 2026 <span>Léo Plassin</span>. Tous droits réservés.
+            </div>
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Accueil</a>
+                <a href="competences.html" class="footer-link">Compétences</a>
+                <a href="projets.html" class="footer-link">Projets</a>
+                <a href="interets.html" class="footer-link">Centres d'intérêt</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+                <a href="https://www.linkedin.com/in/léo-plassin" target="_blank" rel="noopener" class="footer-link" style="display: flex; align-items: center; gap: 4px;">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
